@@ -2,27 +2,29 @@ state={
 	id=799
 	name="STATE_799"
 	provinces={
-		12029 
+		12029 1088
 	}
 	manpower = 234379
 	
-	state_category = enclave
+	state_category = large_town
 
 	history= {
-		owner = SYR
+		owner = ATI
 		add_core_of = TUR
-		add_core_of = SYR
+		add_core_of = ATI
 		victory_points = {
 			12029 1
 		}
+		victory_points = {
+			1088 1
+		}
+		1088 = {
+				naval_base = 1
+			}
 		buildings = {
 			infrastructure = 1
 		}
 
-		1938.9.30 = {
-			owner = TUR
-			controller = TUR
-		}
 	}
 
 	local_supplies=0.0 

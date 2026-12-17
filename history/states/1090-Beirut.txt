@@ -1,0 +1,33 @@
+
+state={
+	id=1090
+	name="STATE_1090"
+	manpower = 1104000
+	
+	state_category = large_town
+
+	history={
+		owner = TRI
+		victory_points = {
+			1108 5 
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 3
+            dockyard= 2
+            arm_factory = 2
+			air_base = 5
+			1108 = {
+				naval_base = 3
+			}
+		}
+
+		add_core_of = TRI
+	}
+
+	provinces={
+		1108 10087
+	}
+
+	local_supplies=10.0 
+}

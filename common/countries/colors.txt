@@ -343,7 +343,7 @@ PAL = {
 	color_ui = rgb { 170  125  80 }
 }
 
-LEB = {
+TRI = {
 	color = rgb { 130  150  60 }
 	color_ui = rgb { 130  150  60 }
 }
@@ -1280,4 +1280,8 @@ EML = {
 RHM = {
 	color = rgb { 93 24 228}
 	color_ui = rgb { 93 24 228}
+}
+ATI = {
+	color= rgb(255, 102, 102)
+	color_ui= rgb(255, 102, 102)
 }

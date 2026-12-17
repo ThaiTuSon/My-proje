@@ -1,0 +1,33 @@
+
+state={
+	id=1091
+	name="STATE_1091"
+	manpower = 849453
+	
+	state_category = rural
+
+	history={
+		owner = SYR
+		buildings = {
+			infrastructure = 2
+			air_base = 5
+		}
+		
+		victory_points = {
+			9861 5
+		}
+		victory_points = {
+			6807 3
+		}
+		victory_points = {
+			784 1
+		}
+		add_core_of = SYR
+	}
+
+	provinces={
+		10383 12442 7513 12316 3942 2013 1056 1072
+	}
+
+	local_supplies=0.0 
+}
