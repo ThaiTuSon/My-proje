@@ -1,0 +1,25 @@
+
+state = {
+	id = 1086
+	name = "STATE_1086" # Molise
+	manpower = 370739
+	
+	state_category = town
+
+	history = {
+		victory_points = { #Campobasso
+			3923 1
+		}
+		owner = TTS
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = ITA
+	}
+
+	provinces = {
+		3923 3966 
+	}
+
+	local_supplies = 0.0 
+}

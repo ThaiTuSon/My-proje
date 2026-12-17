@@ -1,0 +1,10 @@
+on_actions = {
+	on_daily = {
+		effect = {
+			every_state = {
+				calculate_local_trade_power = yes
+				calculate_local_trade_value = yes
+			}
+		}
+	}
+}

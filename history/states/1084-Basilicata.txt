@@ -1,0 +1,38 @@
+
+state = {
+	id = 1084
+	name = "STATE_1084" # Basilicata
+	manpower = 543000
+	
+	state_category = city
+
+	history = {
+		owner = TTS
+		victory_points = {
+			3958 12
+		}
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 2
+			dockyard = 1
+			3968 = {
+				naval_base = 2
+			}
+		}
+		add_core_of = ITA
+		add_core_of = TTS
+		1939.1.1 = {
+			buildings = {
+				arms_factory = 2
+				industrial_complex = 2
+			}
+		}
+	}
+
+	provinces = {
+		3968 6972 9856 3958
+	}
+
+	local_supplies = 0.0 
+}

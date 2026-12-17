@@ -1,0 +1,33 @@
+state = {
+	id = 1085
+	name = "STATE_1085" # Abruzzo
+	
+	state_category = city
+
+	history = {
+		victory_points = {
+			3910 10
+		}
+		owner = LAZ
+		add_core_of = ITA
+		add_core_of = LAZ
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			arms_factory = 1
+			6831 = {
+				naval_base = 1
+			}
+			9838 = {
+				naval_base = 1
+			}
+		}
+
+	}
+
+	provinces = {
+		963 6831 3910 9838 
+	}
+	manpower = 1038159 
+	local_supplies = 8.0 
+}

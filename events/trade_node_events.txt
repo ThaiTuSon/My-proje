@@ -1,0 +1,334 @@
+
+add_namespace = TRN
+
+country_event = {
+    id = TRN.1
+    title = TRN.1.t
+    desc = TRN.1.desc
+    hide_window = yes
+    is_triggered_only = yes
+
+    immediate = {
+
+        if = {
+            limit = {
+                NOT = {
+                    has_global_flag = seg_trade_node_initialized
+                }
+            }
+
+            # Clear old arrays
+            clear_array = global.trade_north_sea
+            clear_array = global.trade_english_channel
+            clear_array = global.trade_genoa
+            clear_array = global.trade_venice
+            clear_array = global.trade_constantinople
+            clear_array = global.trade_china_coast
+
+            # North Sea
+            125 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            126 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            123 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            338 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            128 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            129 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            122 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            127 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            132 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            130 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            15 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            785 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            29 = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            6  = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            977  = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            35  = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            36  = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+            7  = {
+                add_to_array = {
+                    array = global.trade_north_sea
+                    value = this
+                }
+            }
+
+
+
+            #Genoa
+            794 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            165 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            167 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            166 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            31 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            21 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            32 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            22 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            735 = {
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            158 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            162 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            2 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            117 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            156 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            115 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            1 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            114 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            177 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            851 ={
+                add_to_array = {
+                    array = global.trade_genoa
+                    value = this
+                }
+            }
+            159 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+
+            #venice
+
+            160 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            161 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            157 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            849 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            736 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            852 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            850 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            39 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            853 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+            102 ={
+                add_to_array = {
+                    array = global.trade_venice
+                    value = this
+                }
+            }
+
+
+
+            set_global_flag = seg_trade_node_initialized
+        }
+    }
+
+    option = {
+        name = TRN.1.a
+    }
+}

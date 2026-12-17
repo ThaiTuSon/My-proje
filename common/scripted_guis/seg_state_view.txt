@@ -1,0 +1,15 @@
+scripted_gui = {
+
+    seg_state_ltp_gui = {
+
+        window_name = "seg_state_ltp_window"
+
+        context_type = selected_state_context
+
+        parent_window_token = "selected_state_view"
+
+        visible = {
+            always = yes
+        }
+    }
+}

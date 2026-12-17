@@ -1,0 +1,7 @@
+﻿l_english:
+ SEG_LTP_TITLE: "Local Trade Power"
+ SEG_LTP_VALUE: "[?Local_trade_power|.2]"
+ SEG_TV_TITLE: "Local Trade Value"
+ SEG_TV_VALUE: "[?Local_trade_value|.2]"
+
+ 

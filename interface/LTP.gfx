@@ -1,0 +1,19 @@
+### interface/seg_state_trade.gfx
+spriteTypes = {
+	spriteType = {
+		name = "GFX_seg_trade_power_icon"
+		texturefile = "gfx/interface/traded_factories_icon.dds"
+	}
+}
+spriteTypes = {
+	spriteType = {
+		name = "GFX_mapmode_buttons_selected_small_trade_region_map"
+		texturefile = "gfx/interface/seg_trade/seg_trade_node"
+	}
+}
+spriteTypes = {
+	spriteType = {
+		name = "GFX_mapmode_buttons_deselected_small_trade_region_map"
+		texturefile = "gfx/interface/seg_trade/seg_trade_node"
+	}
+}

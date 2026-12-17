@@ -1,0 +1,13 @@
+l_english:
+ MAPMODE_TRADE_NODE_MAP_MODE:0 "§YTrade Nodes§!"
+ MAPMODE_TRADE_NODE_MAP_MODE_NAME:0 "Trade Nodes"
+ MAPMODE_TRADE_NODE_MAP_MODE_DESCRIPTION:0 "Shows the Trade Node assigned to each state."
+
+ trade_node_map_mode_tooltip:0 "§Y[FROM.GetTradeNode]§!"
+ trade_node_map_mode_tooltip_delayed:0 "§F[FROM.GetName] belongs to the §Y[FROM.GetTradeNode]§! Trade Node.§!"
+
+ var_trade_node.0:0 "Unassigned"
+ var_trade_node.1:0 "English Channel"
+ var_trade_node.2:0 "Genoa"
+ var_trade_node.3:0 "Venice"
+ 

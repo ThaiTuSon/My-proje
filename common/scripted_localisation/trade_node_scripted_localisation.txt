@@ -1,0 +1,40 @@
+defined_text = {
+    name = GetTradeNode
+
+    # LUBECK
+    text = {
+        trigger = {
+            is_in_array = {
+                array = global.trade_north_sea
+                value = THIS
+            }
+        }
+        localization_key = var_trade_node.1
+    }
+
+    # ENGLISH CHANNEL
+    text = {
+        trigger = {
+            is_in_array = {
+                array = global.trade_genoa
+                value = THIS
+            }
+        }
+        localization_key = var_trade_node.2
+    }
+    text = {
+        trigger = {
+            is_in_array = {
+                array = global.trade_venice
+                value = THIS
+            }
+        }
+        localization_key = var_trade_node.3
+    }
+  
+
+    # NO TRADE NODE
+    text = {
+        localization_key = var_trade_node.0
+    }
+}

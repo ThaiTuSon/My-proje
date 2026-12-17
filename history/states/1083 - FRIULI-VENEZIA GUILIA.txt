@@ -1,0 +1,31 @@
+state = {
+	id = 1083
+	name = "STATE_1083" 
+	
+	state_category = city
+
+	history = {
+		victory_points = {
+			6626 3
+		}
+		owner = VEZ
+		add_core_of = VEZ
+		buildings = {
+			infrastructure = 1
+			dockyard = 1
+			arms_factory = 1
+			6626 = {
+				naval_base = 5
+			}
+
+		}
+
+	}
+	provinces = {
+		3657 6626 628 9613
+	}
+	manpower = 1038159 # was 1063159 before Istria was merged with Fiume ~25k pop added to new Istria state (Fiume + Pola)
+	buildings_max_level_factor = 1.000
+
+	local_supplies = 0.0 
+}

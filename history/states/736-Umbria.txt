@@ -1,0 +1,23 @@
+state={
+	id=736
+	name="STATE_736"
+	manpower = 160553
+	state_category = town
+	resources={
+		aluminium=15 # was: 24 
+	}
+	history={
+		owner = LAZ
+		victory_points = { 6926 1 }
+		buildings = {
+			infrastructure = 2 
+			industrial_complex = 1
+		}
+		add_core_of = ITA
+		add_core_of = LAZ
+	}
+	provinces={
+		3885 9794 6926 11790
+	}
+	local_supplies=0.0  
+}

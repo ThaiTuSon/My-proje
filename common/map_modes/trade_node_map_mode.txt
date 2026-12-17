@@ -1,0 +1,78 @@
+scripted_map_modes = {
+    seg_trade_node_map_mode = {
+
+        top = {
+            type = none
+        }
+
+        bottom = {
+            type = state
+
+            color = {
+
+                set_temp_variable = {
+                    alpha_temp = 0.95
+                }
+
+             
+                if = {
+                    limit = {
+                        FROM = {
+                            is_in_array = {
+                                array = global.trade_north_sea
+                                value = THIS
+                            }
+                        }
+                    }
+
+                    set_temp_variable = { red = 0.86 }
+                    set_temp_variable = { green = 0.54 }
+                    set_temp_variable = { blue = 0.2235 }
+                    set_temp_variable = { alpha = alpha_temp }
+                }
+
+                else_if = {
+                    limit = {
+                        FROM = {
+                            is_in_array = {
+                                array = global.trade_genoa
+                                value = THIS
+                            }
+                        }
+                    }
+
+                    set_temp_variable = { red = 0.855 }
+                    set_temp_variable = { green = 0.843 }
+                    set_temp_variable = { blue = 0.22 }
+                    set_temp_variable = { alpha = alpha_temp }
+                }
+
+
+        else_if = {
+                    limit = {
+                        FROM = {
+                            is_in_array = {
+                                array = global.trade_venice
+                                value = THIS
+                            }
+                        }
+                    }
+
+                    set_temp_variable = { red = 0.212 }
+                    set_temp_variable = { green = 0.6549 }
+                    set_temp_variable = { blue = 0.6117 }
+                    set_temp_variable = { alpha = alpha_temp }
+                }
+
+
+                
+            }
+
+        }
+
+
+        far_text = none
+        near_text = state
+        update_daily = yes
+    }
+}

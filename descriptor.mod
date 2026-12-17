@@ -1,0 +1,15 @@
+version="0.1.0"
+tags={
+	"Alternative History"
+	"Map"
+	"Gameplay"
+}
+name="LTP"
+supported_version="1.20.*"
+replace_path="history/states"
+replace_path="history/countries"
+replace_path="history/units"
+replace_path="common/country_tags"
+replace_path="common/countries"
+replace_path="map/strategicregions"
+replace_path="map/supplyareas"

@@ -1,0 +1,56 @@
+guiTypes = {
+containerwindowtype = {
+    name = "seg_state_ltp_window"
+    position = { x = 20 y = 425 }
+    size = { width = 390 height = 30 }
+    orientation = UPPER_LEFT
+
+    instantTextBoxType = {
+        name = "seg_ltp_title"
+        position = { x = 205 y = 420 }
+        font = "Main_14"
+        text = "SEG_LTP_TITLE"
+        maxWidth = 260
+        maxHeight = 24
+        format = left
+    }
+
+    instantTextBoxType = {
+        name = "seg_ltp_value"
+        position = { x = 270 y = 420 }
+        font = "Main_14"
+        text = "SEG_LTP_VALUE"
+        maxWidth = 120
+        maxHeight = 24
+        format = right
+    }
+
+    instantTextBoxType = {
+        name = "seg_ltv_title"
+        position = { x = 205 y = 320 }
+        font = "Main_14"
+        text = "SEG_TV_TITLE"
+        maxWidth = 120
+        maxHeight = 24
+        format = right
+    }
+
+    instantTextBoxType = {
+        name = "seg_ltv_value"
+        position = { x = 270 y = 320 }
+        font = "Main_14"
+        text = "SEG_TV_VALUE"
+        maxWidth = 120
+        maxHeight = 24
+        format = right
+    }
+    guiButtonType = {
+	name = "map_mode_trade_nodes_button"
+	position = { x = 200 y = 400 } # Chỉnh vị trí tọa độ nút bấm cho phù hợp
+	quadTextureSprite = "GFX_mapmode_buttons_deselected_big"
+	buttonFont = "hoi_16mbs"
+	buttonText = "Trade"
+	shortcut = "ctrl+t" 
+	clicksound = click_default
+}
+}}
