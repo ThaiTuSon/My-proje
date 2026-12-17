@@ -1285,3 +1285,10 @@ ATI = {
 	color= rgb(255, 102, 102)
 	color_ui= rgb(255, 102, 102)
 }
+JER = {
+    color = rgb { 155 151 160 }
+    color_ui = rgb { 155 151 160 }
+}
+
+
+
