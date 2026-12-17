@@ -389,3 +389,6 @@ TNE = "countries/Ternate.txt"
 BOU = "countries/Bougainville.txt"
 VAN = "countries/Vanuatu.txt"
 CPS = "countries/Champasak.txt"
+
+#new
+JER = "countries/JER - Jerusalem.txt"
