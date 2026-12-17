@@ -1,0 +1,29 @@
+state = {
+	id = 1089
+    state_category = rural
+    manpower = 840002
+    name = "state_1089"
+    history = {
+        
+		owner = PAL
+		add_core_of = PAL
+		add_core_of = ISR
+
+		buildings = {
+			infrastructure = 3 #was: 5
+			industrial_complex = 1
+			air_base = 2
+			4088 = {
+				naval_base = 3
+			}
+		}
+        victory_points = {
+			4088 3 
+		}
+    }
+    provinces = {
+		 4088 11970 7176 1015
+	}
+
+	local_supplies = 0.0 
+}
